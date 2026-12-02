@@ -1,7 +1,7 @@
 # 📦 SQL Server — Estudos e Prática
 
 Repositório de estudos práticos em SQL Server, organizado por trilhas de aprendizado.
-Desenvolvido durante jornada de preparação para as certificações **DP-300** e **DP-900**.
+Desenvolvido durante a jornada de preparação para as certificações Microsoft de **dados** (DP-900, DP-300) e de **IA** (AI-901, DP-800).
 
 ## 🗺️ Trilhas
 
@@ -15,6 +15,7 @@ Desenvolvido durante jornada de preparação para as certificações **DP-300** 
 | `06-dba-infra` | Backup, restore, segurança, SQL Agent, monitoramento | 🔴 Avançado |
 | `07-bi-power-bi` | Views para BI, star schema, conexão Power BI/Excel | 🔴 Avançado |
 | `08-desafios-linx` | Exercícios baseados em tabelas reais do ERP Linx | 🔴 Real World |
+| `09-dp-800-sql-ai` | Plano de estudos DP-800: JSON, REGEXP, embeddings, busca vetorial, RAG, MCP | 🤖 IA + SQL |
 | `referencias` | Cheat sheets, templates e anotações de estudo | 📚 Referência |
 
 ## 🧠 Metodologia pré-query
@@ -26,8 +27,13 @@ Antes de escrever qualquer consulta, responda:
 
 ## 🏅 Progresso de Certificação
 
+**Trilha IA**
+- [ ] AI-901 — Microsoft Azure AI Fundamentals
+- [ ] DP-800 — SQL AI Developer Associate → [plano de estudos](09-dp-800-sql-ai/README.md)
+
+**Trilha Dados**
 - [ ] DP-900 — Azure Data Fundamentals
-- [ ] DP-300 — Administering Relational Databases on Microsoft Azure
+- [ ] DP-300 — Administering Microsoft Azure SQL Solutions
 
 ## 🛠️ Ambiente
 
